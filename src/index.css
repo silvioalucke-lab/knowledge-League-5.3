@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0D1117;
+    color: #E2E8F0;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #121214;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2D3B52;
+    border-radius: 2px;
+  }
+}
+
+@layer utilities {
+  .text-glow-cyan {
+    color: #00C8E8;
+  }
+
+  .border-glow-cyan {
+    box-shadow: inset 0 0 0 1px rgba(0, 229, 255, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
+  }
+
+  .glass-card {
+    background: rgba(30, 41, 59, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .tab-transition {
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .btn-press {
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+  }
+
+  .btn-press:active {
+    transform: scale(0.97);
+  }
+
+  .shimmer-bg {
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.04) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    background-size: 200% 100%;
+  }
+
+  .badge-bronze {
+    background: linear-gradient(135deg, #CD7F32 0%, #A0522D 100%);
+    box-shadow: 0 1px 4px rgba(205, 127, 50, 0.25);
+  }
+
+  .badge-silver {
+    background: linear-gradient(135deg, #94A3B8 0%, #64748B 100%);
+    box-shadow: 0 1px 4px rgba(148, 163, 184, 0.25);
+  }
+
+  .badge-gold {
+    background: linear-gradient(135deg, #FFD700 0%, #DAA520 100%);
+    box-shadow: 0 1px 4px rgba(255, 215, 0, 0.25);
+  }
+
+  .badge-platinum {
+    background: linear-gradient(135deg, #00E5FF 0%, #0099CC 100%);
+    box-shadow: 0 1px 4px rgba(0, 229, 255, 0.25);
+  }
+
+  .badge-champion {
+    background: linear-gradient(135deg, #F43F5E 0%, #F97316 100%);
+    box-shadow: 0 1px 4px rgba(244, 63, 94, 0.25);
+  }
+
+  .badge-diamond {
+    background: linear-gradient(135deg, #00E5FF 0%, #0099CC 100%);
+    box-shadow: 0 1px 4px rgba(0, 229, 255, 0.25);
+  }
+
+  .nav-active-indicator {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #00E5FF;
+  }
+}
